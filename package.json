@@ -1,0 +1,17 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "个人简历网站",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx --yes http-server . -p 3000 -o",
+    "open": "start .",
+    "deploy": "echo 将文件推送到 GitHub 仓库：yourusername.github.io"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

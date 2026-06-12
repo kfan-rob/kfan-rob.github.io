@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>孙柯凡 - 个人简历</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">孙柯凡</a>
+      <button class="menu-toggle" aria-label="菜单" onclick="toggleMenu()">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">关于</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero 区域 -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="avatar-wrapper">
+        <!-- ====== 照片区域 ====== -->
+        <!-- 把你的照片放到 portfolio/images/ 目录下，命名为 photo.jpg -->
+        <!-- 取消下面一行的注释来使用照片，或删除 <div class="avatar-placeholder">...</div> -->
+        <!-- <img src="./images/photo.jpg" alt="孙柯凡的照片" class="avatar-photo"> -->
+        <div class="avatar-placeholder">
+          <span class="avatar-placeholder-icon">📷</span>
+          <span class="avatar-placeholder-text">放置照片</span>
+        </div>
+        <!-- ====== 照片区域结束 ====== -->
+      </div>
+      <h1 class="hero-title">你好，我是 <span class="highlight">孙柯凡</span></h1>
+      <!-- ====== 职业方向 - 自行修改 ====== -->
+      <p class="hero-subtitle">全栈开发工程师</p>
+      <!-- ================================== -->
+      <!-- ====== 一句话简介 - 自行修改 ====== -->
+      <p class="hero-desc">热衷于构建优雅、高性能的 Web 应用，持续学习新技术。</p>
+      <!-- ================================== -->
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">联系我</a>
+        <a href="https://github.com/kfan-rob" target="_blank" class="btn btn-outline">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我 -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <!-- ====== 自我介绍 - 自行修改 ====== -->
+          <p>这里写一段自我介绍。例如：拥有 X 年开发经验的工程师，专注于 XX 技术栈。</p>
+          <p>善于解决复杂的技术问题，具备良好的团队协作能力和文档编写习惯。</p>
+          <!-- ================================ -->
+        </div>
+        <div class="info-cards">
+          <!-- ====== 个人信息 - 自行修改 ====== -->
+          <div class="info-card">
+            <span class="info-icon">📍</span>
+            <span>中国 · 城市</span>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🎓</span>
+            <span>学校 · 专业</span>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">💼</span>
+            <span>X 年经验</span>
+          </div>
+          <!-- ================================ -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">技能</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>前端</h3>
+          <div class="skill-tags">
+            <!-- ====== 前端技能 - 自行修改 ====== -->
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">React</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">Next.js</span>
+            <!-- ================================ -->
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>后端</h3>
+          <div class="skill-tags">
+            <!-- ====== 后端技能 - 自行修改 ====== -->
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">Python</span>
+            <span class="tag">Go</span>
+            <span class="tag">RESTful API</span>
+            <!-- ================================ -->
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>数据库 & DevOps</h3>
+          <div class="skill-tags">
+            <!-- ====== 数据库/运维 - 自行修改 ====== -->
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Docker</span>
+            <span class="tag">CI/CD</span>
+            <!-- ================================ -->
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>工具 & 其他</h3>
+          <div class="skill-tags">
+            <!-- ====== 工具/其他 - 自行修改 ====== -->
+            <span class="tag">Git</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Linux</span>
+            <span class="tag">敏捷开发</span>
+            <!-- ================================ -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">联系方式</h2>
+      <div class="contact-grid">
+        <!-- ====== 联系方式 - 自行修改 ====== -->
+        <a href="mailto:kefan_sun@163.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <span class="contact-label">邮箱</span>
+          <span class="contact-value">kefan_sun@163.com</span>
+        </a>
+        <a href="https://github.com/kfan-rob" target="_blank" class="contact-card">
+          <span class="contact-icon">🐙</span>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/kfan-rob</span>
+        </a>
+        <a href="https://www.linkedin.com/in/kfan-rob" target="_blank" class="contact-card">
+          <span class="contact-icon">💼</span>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/kfan-rob</span>
+        </a>
+        <!-- ================================ -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 孙柯凡 · Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
